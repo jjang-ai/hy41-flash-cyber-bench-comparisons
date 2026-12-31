@@ -1,0 +1,40 @@
+{
+  "passed": 5,
+  "total": 5,
+  "tok_total": 4961,
+  "results": [
+    {
+      "test": "parallel_tool_call",
+      "ok": true,
+      "n_calls": 2,
+      "finish": "tool_calls",
+      "tok": 110
+    },
+    {
+      "test": "forced_tool_call",
+      "ok": true,
+      "finish": "stop",
+      "tok": 225
+    },
+    {
+      "test": "tool_roundtrip",
+      "ok": true,
+      "finish": "stop",
+      "tok": 105
+    },
+    {
+      "test": "coding_exec_topo_sort",
+      "ok": true,
+      "finish": "stop",
+      "tok": 2782,
+      "err": ""
+    },
+    {
+      "test": "coding_exec_weighted_intervals",
+      "ok": true,
+      "finish": "stop",
+      "tok": 1739,
+      "err": ""
+    }
+  ]
+}

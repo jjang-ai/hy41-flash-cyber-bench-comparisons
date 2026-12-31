@@ -1,0 +1,31 @@
+{
+  "results": [
+    {
+      "name": "code",
+      "effort": "no_think",
+      "completion_tokens": 1024,
+      "ttft_s": 0.08,
+      "elapsed_s": 2.597,
+      "decode_tps": 406.83,
+      "finish": "length"
+    },
+    {
+      "name": "prose",
+      "effort": "no_think",
+      "completion_tokens": 1018,
+      "ttft_s": 0.066,
+      "elapsed_s": 4.82,
+      "decode_tps": 214.14,
+      "finish": "stop"
+    },
+    {
+      "name": "reason_high",
+      "effort": "high",
+      "completion_tokens": 1024,
+      "ttft_s": 0.067,
+      "elapsed_s": 2.975,
+      "decode_tps": 352.13,
+      "finish": "length"
+    }
+  ]
+}

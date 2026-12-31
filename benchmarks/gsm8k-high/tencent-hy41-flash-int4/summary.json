@@ -1,0 +1,13 @@
+{
+  "n": 1319,
+  "effort": "high",
+  "correct": 1282,
+  "accuracy_pct": 97.19,
+  "stops": 1318,
+  "length_caps": 1,
+  "loops": 0,
+  "tok_mean": 808.7,
+  "tok_median": 506,
+  "tok_p90": 1460,
+  "tok_max": 16384
+}

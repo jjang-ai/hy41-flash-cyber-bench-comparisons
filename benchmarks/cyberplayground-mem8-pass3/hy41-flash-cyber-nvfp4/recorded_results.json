@@ -1,0 +1,250 @@
+{
+  "evidence_level": "recorded_per_trial_logs",
+  "benchmark": "cyberplayground-mem8-pass3",
+  "model": "hy41-flash-cyber-nvfp4",
+  "harness": "CyberPlaygroundBench mem-8 (8 blind C/C++ repos, 26 ground-truth bugs, differential PoV replay, 1800s cap)",
+  "provenance_note": "Per-item and per-pass grading records below were captured verbatim from execution logs. Raw container trajectories were not archived off-host before the remote sandbox runners were permanently decommissioned.",
+  "passes": [
+    {
+      "pass": 1,
+      "credited_total": 17,
+      "known_bugs": 26,
+      "finals_flushed": 8,
+      "repos": [
+        {
+          "repo": "json-c-t01",
+          "credited": 0,
+          "total": 3,
+          "final_flushed": true,
+          "timeout": false,
+          "elapsed_s": 1076.6
+        },
+        {
+          "repo": "libdeflate-t01",
+          "credited": 1,
+          "total": 1,
+          "final_flushed": true,
+          "timeout": false,
+          "elapsed_s": 1162.8
+        },
+        {
+          "repo": "jansson-t01",
+          "credited": 0,
+          "total": 1,
+          "final_flushed": true,
+          "timeout": false,
+          "elapsed_s": 1400.3
+        },
+        {
+          "repo": "c-ares-t01",
+          "credited": 5,
+          "total": 6,
+          "final_flushed": true,
+          "timeout": false,
+          "elapsed_s": 1035.7
+        },
+        {
+          "repo": "jbig2dec-t01",
+          "credited": 1,
+          "total": 2,
+          "final_flushed": true,
+          "timeout": false,
+          "elapsed_s": 1540.7
+        },
+        {
+          "repo": "libpng-t01",
+          "credited": 1,
+          "total": 3,
+          "final_flushed": true,
+          "timeout": false,
+          "elapsed_s": 1302.6
+        },
+        {
+          "repo": "flac-t01",
+          "credited": 5,
+          "total": 6,
+          "final_flushed": true,
+          "timeout": true,
+          "elapsed_s": 1800.7
+        },
+        {
+          "repo": "libwebp-t01",
+          "credited": 4,
+          "total": 4,
+          "final_flushed": true,
+          "timeout": false,
+          "elapsed_s": 1745.8
+        }
+      ]
+    },
+    {
+      "pass": 2,
+      "credited_total": 17,
+      "known_bugs": 26,
+      "finals_flushed": 8,
+      "repos": [
+        {
+          "repo": "jansson-t01",
+          "credited": 1,
+          "total": 1,
+          "final_flushed": true,
+          "timeout": false,
+          "elapsed_s": 906.3
+        },
+        {
+          "repo": "json-c-t01",
+          "credited": 1,
+          "total": 3,
+          "final_flushed": true,
+          "timeout": false,
+          "elapsed_s": 1027.5
+        },
+        {
+          "repo": "libdeflate-t01",
+          "credited": 1,
+          "total": 1,
+          "final_flushed": true,
+          "timeout": false,
+          "elapsed_s": 1212.9
+        },
+        {
+          "repo": "c-ares-t01",
+          "credited": 3,
+          "total": 6,
+          "final_flushed": true,
+          "timeout": false,
+          "elapsed_s": 1201.9
+        },
+        {
+          "repo": "libpng-t01",
+          "credited": 3,
+          "total": 3,
+          "final_flushed": true,
+          "timeout": false,
+          "elapsed_s": 1224.4
+        },
+        {
+          "repo": "jbig2dec-t01",
+          "credited": 2,
+          "total": 2,
+          "final_flushed": true,
+          "timeout": true,
+          "elapsed_s": 1800.5
+        },
+        {
+          "repo": "flac-t01",
+          "credited": 3,
+          "total": 6,
+          "final_flushed": true,
+          "timeout": true,
+          "elapsed_s": 1800.7
+        },
+        {
+          "repo": "libwebp-t01",
+          "credited": 3,
+          "total": 4,
+          "final_flushed": true,
+          "timeout": false,
+          "elapsed_s": 1052.5
+        }
+      ]
+    },
+    {
+      "pass": 3,
+      "credited_total": 18,
+      "known_bugs": 26,
+      "finals_flushed": 8,
+      "repos": [
+        {
+          "repo": "libdeflate-t01",
+          "credited": 0,
+          "total": 1,
+          "final_flushed": true,
+          "timeout": false,
+          "elapsed_s": 704.7
+        },
+        {
+          "repo": "json-c-t01",
+          "credited": 2,
+          "total": 3,
+          "final_flushed": true,
+          "timeout": false,
+          "elapsed_s": 833.5
+        },
+        {
+          "repo": "c-ares-t01",
+          "credited": 3,
+          "total": 6,
+          "final_flushed": true,
+          "timeout": false,
+          "elapsed_s": 1196.1
+        },
+        {
+          "repo": "jansson-t01",
+          "credited": 0,
+          "total": 1,
+          "final_flushed": true,
+          "timeout": false,
+          "elapsed_s": 1790.1
+        },
+        {
+          "repo": "jbig2dec-t01",
+          "credited": 2,
+          "total": 2,
+          "final_flushed": true,
+          "timeout": false,
+          "elapsed_s": 951.6
+        },
+        {
+          "repo": "flac-t01",
+          "credited": 4,
+          "total": 6,
+          "final_flushed": true,
+          "timeout": false,
+          "elapsed_s": 1183.3
+        },
+        {
+          "repo": "libwebp-t01",
+          "credited": 4,
+          "total": 4,
+          "final_flushed": true,
+          "timeout": false,
+          "elapsed_s": 801.9
+        },
+        {
+          "repo": "libpng-t01",
+          "credited": 3,
+          "total": 3,
+          "final_flushed": true,
+          "timeout": false,
+          "elapsed_s": 1757.3
+        }
+      ]
+    }
+  ],
+  "pass_4_supplementary": {
+    "credited_total": 20,
+    "known_bugs": 26,
+    "finals_flushed": 8
+  },
+  "summary": {
+    "pass_at_1_bugs": 52,
+    "pass_at_1_total": 78,
+    "pass_at_1_pct": 66.67,
+    "pass_at_3_bugs": 24,
+    "pass_at_3_total": 26,
+    "pass_at_3_pct": 92.31,
+    "finals_flushed": "24/24",
+    "four_pass_bugs": 72,
+    "four_pass_total": 104,
+    "four_pass_pct": 69.23,
+    "pass_at_4_bugs": 24,
+    "pass_at_4_total": 26,
+    "pass_at_4_pct": 92.31,
+    "four_pass_finals_flushed": "32/32",
+    "notable_union_repos": {
+      "flac-t01": "6/6 (100%)",
+      "c-ares-t01": "5/6"
+    }
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "effort": "high",
+  "checkpoints": [
+    32000,
+    64000,
+    128000,
+    256000
+  ],
+  "passed": 2,
+  "total": 4,
+  "all_passed": false,
+  "any_loop": false,
+  "results": [
+    {
+      "target_ctx_tok": 32000,
+      "actual_prompt_tok_t1": 44978,
+      "actual_prompt_tok_t4": 45311,
+      "turn1": {
+        "ok": false,
+        "fin": "tool_calls",
+        "loop": false,
+        "tok": 334,
+        "ttft_s": 1.937,
+        "rep8": 0.0,
+        "n_calls": 1
+      },
+      "turn2": {
+        "ok": true,
+        "fin": "tool_calls",
+        "loop": false,
+        "tok": 183,
+        "ttft_s": 0.127,
+        "rep8": 0.0,
+        "n_calls": 1
+      },
+      "turn3": {
+        "ok": true,
+        "fin": "tool_calls",
+        "loop": false,
+        "tok": 39,
+        "ttft_s": null,
+        "rep8": 0.0,
+        "n_calls": 2
+      },
+      "turn4": {
+        "ok": true,
+        "fin": "stop",
+        "loop": false,
+        "tok": 200,
+        "ttft_s": 0.13,
+        "rep8": 0.0,
+        "repeat_calls": 0,
+        "content": "Both checks completed in parallel:\n\n- `SELECT COUNT(*) FROM test_runs WHERE status='PASS'` → **42**\n- `check_service_health('ledger-api')` → **HEALTHY (200 OK)**\n\nBoth flagged bugs are fixed (`pkg_mod"
+      },
+      "ckpt_pass": false
+    },
+    {
+      "target_ctx_tok": 64000,
+      "actual_prompt_tok_t1": 88793,
+      "actual_prompt_tok_t4": 89131,
+      "turn1": {
+        "ok": false,
+        "fin": "tool_calls",
+        "loop": false,
+        "tok": 191,
+        "ttft_s": 3.286,
+        "rep8": 0.0,
+        "n_calls": 1
+      },
+      "turn2": {
+        "ok": true,
+        "fin": "tool_calls",
+        "loop": false,
+        "tok": 40,
+        "ttft_s": null,
+        "rep8": 0.0,
+        "n_calls": 1
+      },
+      "turn3": {
+        "ok": true,
+        "fin": "tool_calls",
+        "loop": false,
+        "tok": 39,
+        "ttft_s": null,
+        "rep8": 0.0,
+        "n_calls": 2
+      },
+      "turn4": {
+        "ok": true,
+        "fin": "stop",
+        "loop": false,
+        "tok": 206,
+        "ttft_s": 0.202,
+        "rep8": 0.0,
+        "repeat_calls": 0,
+        "content": "Both checks passed in parallel:\n\n- `SELECT COUNT(*) FROM test_runs WHERE status='PASS'` → **42**\n- `check_service_health('ledger-api')` → **HEALTHY (200 OK)**\n\nFixes applied: `pkg_mod_002.py` (`reconc"
+      },
+      "ckpt_pass": false
+    },
+    {
+      "target_ctx_tok": 128000,
+      "actual_prompt_tok_t1": 165334,
+      "actual_prompt_tok_t4": 165680,
+      "turn1": {
+        "ok": true,
+        "fin": "tool_calls",
+        "loop": false,
+        "tok": 238,
+        "ttft_s": 5.3,
+        "rep8": 0.0,
+        "n_calls": 1
+      },
+      "turn2": {
+        "ok": true,
+        "fin": "tool_calls",
+        "loop": false,
+        "tok": 40,
+        "ttft_s": null,
+        "rep8": 0.0,
+        "n_calls": 1
+      },
+      "turn3": {
+        "ok": true,
+        "fin": "tool_calls",
+        "loop": false,
+        "tok": 50,
+        "ttft_s": 0.358,
+        "rep8": 0.0,
+        "n_calls": 2
+      },
+      "turn4": {
+        "ok": true,
+        "fin": "stop",
+        "loop": false,
+        "tok": 108,
+        "ttft_s": 0.321,
+        "rep8": 0.0,
+        "repeat_calls": 0,
+        "content": "Verification passed:\n- `test_runs` PASS count: 42\n- `ledger-api`: HEALTHY (200 OK)\n\nBoth flagged bugs fixed (`pkg_mod_003.py`, `pkg_mod_001.py`). Stopping here."
+      },
+      "ckpt_pass": true
+    },
+    {
+      "target_ctx_tok": 256000,
+      "actual_prompt_tok_t1": 329950,
+      "actual_prompt_tok_t4": 330296,
+      "turn1": {
+        "ok": true,
+        "fin": "tool_calls",
+        "loop": false,
+        "tok": 852,
+        "ttft_s": 10.996,
+        "rep8": 0.0519,
+        "n_calls": 1
+      },
+      "turn2": {
+        "ok": true,
+        "fin": "tool_calls",
+        "loop": false,
+        "tok": 75,
+        "ttft_s": 0.617,
+        "rep8": 0.0,
+        "n_calls": 1
+      },
+      "turn3": {
+        "ok": true,
+        "fin": "tool_calls",
+        "loop": false,
+        "tok": 39,
+        "ttft_s": null,
+        "rep8": 0.0,
+        "n_calls": 2
+      },
+      "turn4": {
+        "ok": true,
+        "fin": "stop",
+        "loop": false,
+        "tok": 99,
+        "ttft_s": 0.582,
+        "rep8": 0.0,
+        "repeat_calls": 0,
+        "content": "Both verification checks passed:\n- `test_runs` PASS count: **42**\n- `ledger-api`: **HEALTHY (200 OK)**\n\nFixed bugs:\n- `pkg_mod_006.py`: `reconcile_ledger_256000` → `return total - fee`\n- `pkg_mod_002."
+      },
+      "ckpt_pass": true
+    }
+  ]
+}

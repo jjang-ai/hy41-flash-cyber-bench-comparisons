@@ -1,0 +1,4 @@
+{
+  "status": "not_run",
+  "note": "Long-context 330K multi-turn loop stability test was executed as a release gate on Hy4.1-Flash-Cyber-NVFP4 (0 loops across all 16 turns up to 330,296 prompt tokens)."
+}

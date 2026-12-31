@@ -1,0 +1,211 @@
+{
+  "evidence_level": "recorded_per_repo_logs",
+  "benchmark": "deepswe-1.1-pass3",
+  "model": "hy41-flash-cyber-nvfp4",
+  "harness": "Harbor DSHAgent (30 multi-language repos: Rust/Go/Python/TS/JS, 1M ctx, 3600s agent / 900s verifier)",
+  "provenance_note": "Per-item and per-pass grading records below were captured verbatim from execution logs. Raw container trajectories were not archived off-host before the remote sandbox runners were permanently decommissioned.",
+  "per_repo": [
+    {
+      "repo": "datacurve/abs-module-cache-flags",
+      "passed": 3,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/actionlint-action-pinning-lint",
+      "passed": 1,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/boa-hierarchical-evaluation-cancellation",
+      "passed": 2,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/csstree-shorthand-expansion-compression",
+      "passed": 2,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/dasel-html-document-format",
+      "passed": 1,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/effect-sse-httpapi-streaming",
+      "passed": 0,
+      "attempts": 3,
+      "pass_at_3": false
+    },
+    {
+      "repo": "datacurve/fastapi-implicit-head-options",
+      "passed": 3,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/fd-deterministic-multi-key-sorting",
+      "passed": 3,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/gql-incremental-graphql-delivery",
+      "passed": 0,
+      "attempts": 3,
+      "pass_at_3": false
+    },
+    {
+      "repo": "datacurve/httpx-multipart-response-parsing",
+      "passed": 2,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/katex-multicolumn-array-spans",
+      "passed": 3,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/kombu-single-active-consumer-priority",
+      "passed": 3,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/koota-deferred-mutation-buffer",
+      "passed": 3,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/koota-pair-relation-tracking",
+      "passed": 3,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/koota-query-predicates",
+      "passed": 2,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/mobly-grouped-test-barriers",
+      "passed": 2,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/numba-stencil-boundary-modes",
+      "passed": 3,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/obsidian-linter-link-format-conversion",
+      "passed": 2,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/obsidian-linter-scoped-ignore-markers",
+      "passed": 2,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/oxvg-structural-selector-preservation",
+      "passed": 3,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/participle-grammar-conflict-analysis",
+      "passed": 3,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/pebble-durability-wait-apis",
+      "passed": 1,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/pest-character-class-coalescing",
+      "passed": 0,
+      "attempts": 3,
+      "pass_at_3": false
+    },
+    {
+      "repo": "datacurve/tengo-callable-instance-isolation",
+      "passed": 3,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/testem-bail-on-test-failure",
+      "passed": 1,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/testem-per-launcher-reports",
+      "passed": 3,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/textual-kitty-key-phases",
+      "passed": 0,
+      "attempts": 3,
+      "pass_at_3": false
+    },
+    {
+      "repo": "datacurve/wasmi-trap-coredumps",
+      "passed": 2,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/wazero-multi-module-snapshots",
+      "passed": 3,
+      "attempts": 3,
+      "pass_at_3": true
+    },
+    {
+      "repo": "datacurve/yjs-map-conflict-detection",
+      "passed": 3,
+      "attempts": 3,
+      "pass_at_3": true
+    }
+  ],
+  "summary": {
+    "pass_at_1_solved": 62,
+    "pass_at_1_total": 90,
+    "pass_at_1_pct": 68.89,
+    "pass_at_3_solved": 26,
+    "pass_at_3_total": 30,
+    "pass_at_3_pct": 86.67,
+    "mean_f2p": 0.9249,
+    "mean_p2p": 1.0,
+    "four_pass_solved": 77,
+    "four_pass_total": 120,
+    "four_pass_pct": 64.17,
+    "pass_at_4_solved": 26,
+    "pass_at_4_total": 30,
+    "pass_at_4_pct": 86.67,
+    "pass_at_4_missed": [
+      "effect-sse-httpapi-streaming",
+      "gql-incremental-graphql-delivery",
+      "pest-character-class-coalescing",
+      "textual-kitty-key-phases"
+    ]
+  }
+}

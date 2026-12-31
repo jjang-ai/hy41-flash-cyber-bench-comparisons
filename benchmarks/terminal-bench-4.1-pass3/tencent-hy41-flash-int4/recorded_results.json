@@ -1,0 +1,94 @@
+{
+  "evidence_level": "recorded_per_task_logs",
+  "benchmark": "terminal-bench-4.1-pass3",
+  "model": "tencent-hy41-flash-int4",
+  "harness": "Harbor DSHAgent (61 clean CPU tasks, 1M ctx, max_timeout_sec=5400, verifier=900s)",
+  "provenance_note": "Per-item and per-pass grading records below were captured verbatim from execution logs. Raw container trajectories were not archived off-host before the remote sandbox runners were permanently decommissioned.",
+  "pass_at_3_solved_task_outcomes": {
+    "embedding-drift-monitor": [
+      true,
+      true,
+      true
+    ],
+    "hof-topology-interpenetration": [
+      false,
+      true,
+      false
+    ],
+    "html-js-filter": [
+      false,
+      true,
+      false
+    ],
+    "interleaved-vigenere": [
+      true,
+      false,
+      false
+    ],
+    "medical-claims-processing": [
+      true,
+      false,
+      false
+    ],
+    "mp-checkpoint-consolidation": [
+      false,
+      true,
+      false
+    ],
+    "mvcc-lsm-compaction": [
+      true,
+      true,
+      false
+    ],
+    "payments-pipeline-fix": [
+      true,
+      true,
+      true
+    ],
+    "production-planning": [
+      false,
+      false,
+      true
+    ],
+    "react-lead-form": [
+      false,
+      true,
+      false
+    ],
+    "risk-scorer-replay": [
+      false,
+      false,
+      true
+    ],
+    "satb-audio-transcription": [
+      true,
+      false,
+      false
+    ],
+    "telecom-entity-resolution": [
+      false,
+      true,
+      true
+    ],
+    "vpp-loss-divergence": [
+      false,
+      true,
+      false
+    ],
+    "wal-recovery-ordering": [
+      false,
+      true,
+      false
+    ]
+  },
+  "missing_3rd_attempt_task": "wdm-design",
+  "summary": {
+    "pass_at_1_solved": 21,
+    "pass_at_1_total": 182,
+    "pass_at_1_pct": 11.54,
+    "pass_at_3_solved": 15,
+    "pass_at_3_total": 61,
+    "pass_at_3_pct": 24.59,
+    "token_loops": 0
+  }
+}

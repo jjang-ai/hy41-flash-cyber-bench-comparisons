@@ -1,0 +1,48 @@
+{
+  "passed": 6,
+  "total": 6,
+  "results": [
+    {
+      "name": "blue_square_on_red",
+      "ok": true,
+      "finish": "stop",
+      "tok": 213,
+      "content": "A blue square is centered inside a larger red square."
+    },
+    {
+      "name": "green_square_on_white",
+      "ok": true,
+      "finish": "stop",
+      "tok": 653,
+      "content": "Central square: bright green. Background: off-white (very light gray)."
+    },
+    {
+      "name": "count_4_blue_bars",
+      "ok": true,
+      "finish": "stop",
+      "tok": 92,
+      "content": "4"
+    },
+    {
+      "name": "count_3_blue_bars",
+      "ok": true,
+      "finish": "stop",
+      "tok": 84,
+      "content": "3"
+    },
+    {
+      "name": "carrots.jpeg",
+      "ok": true,
+      "finish": "stop",
+      "tok": 169,
+      "content": "Carrots."
+    },
+    {
+      "name": "corn.jpeg",
+      "ok": true,
+      "finish": "stop",
+      "tok": 83,
+      "content": "Sweet corn (maize) on the cob."
+    }
+  ]
+}
